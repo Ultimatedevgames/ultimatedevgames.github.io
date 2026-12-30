@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Super Diamond Rush</title>
+  <meta name="description" content="Privacy Policy for Super Diamond Rush: local game data, optional rewarded ads via Google AdMob, player rights and contact.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0b0820">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+  <link rel="canonical" href="__PRIVACY_URL_EN__">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Privacy Policy — Super Diamond Rush">
+  <meta property="og:description" content="Local game data, optional rewarded ads via Google AdMob, player rights and contact.">
+  <meta property="og:url" content="__PRIVACY_URL_EN__">
+  <link rel="alternate" hreflang="fr" href="__PRIVACY_URL_FR__">
+  <link rel="alternate" hreflang="en" href="__PRIVACY_URL_EN__">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0820'/%3E%3Cpath d='M32 9 52 25 32 55 12 25Z' fill='%2335e6ff'/%3E%3Cpath d='M32 9 41 25 32 55 23 25Z' fill='%23ffffff' opacity='.85'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080617;
+      --bg-soft: #100b2d;
+      --panel: rgba(20, 13, 52, 0.86);
+      --panel-2: rgba(29, 19, 72, 0.72);
+      --ink: #f4f1ff;
+      --muted: #bbb4dd;
+      --line: rgba(124, 104, 222, 0.35);
+      --cyan: #4be7ff;
+      --pink: #ff72bd;
+      --gold: #ffd45c;
+      --violet: #b59aff;
+      --warn-bg: rgba(255, 212, 92, 0.1);
+      --warn-line: rgba(255, 212, 92, 0.45);
+      --radius: 18px;
+      --max: 1040px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      background:
+        radial-gradient(1100px 620px at 85% -10%, rgba(255, 114, 189, 0.22), transparent 62%),
+        radial-gradient(900px 620px at 0% 8%, rgba(75, 231, 255, 0.16), transparent 58%),
+        radial-gradient(900px 700px at 50% 110%, rgba(124, 78, 255, 0.2), transparent 62%),
+        var(--bg);
+      font-family: "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--cyan); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: #ffffff; }
+    a:focus-visible, summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
+    .skip {
+      position: absolute; left: -9999px; top: 0; z-index: 10;
+      background: var(--gold); color: #17102e; padding: 10px 16px; font-weight: 700;
+    }
+    .skip:focus { left: 16px; top: 16px; }
+    .wrap { width: min(var(--max), calc(100% - 36px)); margin: 0 auto; }
+    .hero { padding: 44px 0 26px; }
+    .topline { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; font-size: 0.8rem; color: var(--muted); }
+    .diamond { width: 26px; height: 26px; flex: 0 0 26px; filter: drop-shadow(0 0 10px rgba(75, 231, 255, 0.55)); }
+    .lang {
+      display: inline-flex; align-items: center; gap: 6px; padding: 6px 13px; border-radius: 999px;
+      border: 1px solid var(--line); background: rgba(13, 9, 38, 0.7); color: var(--ink);
+      font-size: 0.83rem; font-weight: 600; text-decoration: none;
+    }
+    .lang:hover { border-color: var(--cyan); color: var(--cyan); }
+    .eyebrow {
+      display: inline-block; margin: 30px 0 10px; padding: 5px 12px; border-radius: 999px;
+      border: 1px solid rgba(255, 114, 189, 0.45); background: rgba(255, 114, 189, 0.1);
+      color: #ffc3e2; font-size: 0.76rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+    }
+    h1 {
+      margin: 0 0 10px; font-size: clamp(2.05rem, 5.4vw, 3.55rem); line-height: 1.06;
+      letter-spacing: -0.025em; font-weight: 850;
+      background: linear-gradient(95deg, #ffffff 8%, #ffd2e9 46%, #8ff2ff 96%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .game-name { margin: 0; font-size: clamp(1.05rem, 2.3vw, 1.28rem); font-weight: 700; color: var(--gold); letter-spacing: 0.01em; }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; padding: 0; list-style: none; }
+    .meta li {
+      padding: 5px 11px; border-radius: 999px; background: rgba(255, 255, 255, 0.055);
+      border: 1px solid rgba(255, 255, 255, 0.1); color: var(--muted); font-size: 0.8rem;
+    }
+    .summary {
+      margin: 28px 0 8px; padding: 22px; border-radius: var(--radius);
+      background: linear-gradient(145deg, rgba(31, 20, 82, 0.92), rgba(13, 10, 41, 0.92));
+      border: 1px solid rgba(75, 231, 255, 0.28);
+      box-shadow: 0 22px 70px rgba(0, 0, 0, 0.32);
+    }
+    .summary h2 { margin: 0 0 14px; font-size: 1.05rem; letter-spacing: 0.01em; color: var(--cyan); }
+    .cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    .card { padding: 14px; border-radius: 13px; background: var(--panel-2); border: 1px solid var(--line); }
+    .card strong { display: block; margin-bottom: 4px; font-size: 0.93rem; color: #ffffff; }
+    .card span { display: block; font-size: 0.82rem; line-height: 1.48; color: var(--muted); }
+    .layout { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 30px; align-items: start; padding: 26px 0 60px; }
+    .toc {
+      position: sticky; top: 18px; padding: 18px 16px; border-radius: 16px;
+      background: rgba(12, 9, 36, 0.78); border: 1px solid var(--line);
+    }
+    .toc h2 { margin: 0 0 10px; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--muted); }
+    .toc ol { margin: 0; padding: 0 0 0 20px; font-size: 0.86rem; line-height: 1.45; }
+    .toc li { margin: 7px 0; color: var(--muted); }
+    .toc a { color: #dcd6f8; text-decoration: none; }
+    .toc a:hover { color: var(--cyan); text-decoration: underline; }
+    main { min-width: 0; }
+    section.doc {
+      margin: 0 0 16px; padding: 24px 26px; border-radius: var(--radius);
+      background: var(--panel); border: 1px solid var(--line);
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.18);
+    }
+    section.doc h2 {
+      display: flex; align-items: baseline; gap: 10px; margin: 0 0 12px;
+      font-size: 1.3rem; line-height: 1.28; letter-spacing: -0.01em; color: #ffffff;
+    }
+    .num {
+      flex: 0 0 auto; min-width: 1.9em; padding: 2px 8px 3px; border-radius: 8px;
+      background: rgba(75, 231, 255, 0.12); border: 1px solid rgba(75, 231, 255, 0.3);
+      color: var(--cyan); font-size: 0.78em; font-weight: 800; text-align: center; letter-spacing: 0.03em;
+    }
+    section.doc h3 { margin: 20px 0 8px; font-size: 1.02rem; color: var(--gold); }
+    section.doc p { margin: 0 0 12px; }
+    section.doc p:last-child, section.doc ul:last-child { margin-bottom: 0; }
+    section.doc ul, section.doc ol { margin: 0 0 12px; padding-left: 22px; }
+    section.doc li { margin: 6px 0; }
+    .muted { color: var(--muted); }
+    .small { font-size: 0.86rem; line-height: 1.55; }
+    .callout {
+      margin: 14px 0; padding: 13px 15px; border-radius: 12px;
+      background: rgba(75, 231, 255, 0.075); border: 1px solid rgba(75, 231, 255, 0.25);
+      font-size: 0.92rem;
+    }
+    .callout.warn { background: var(--warn-bg); border-color: var(--warn-line); }
+    .callout strong { color: #ffffff; }
+    .table-wrap { margin: 14px 0; overflow-x: auto; border: 1px solid var(--line); border-radius: 13px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; line-height: 1.5; }
+    caption { caption-side: top; padding: 11px 13px; text-align: left; color: var(--muted); font-size: 0.82rem; background: rgba(8, 6, 23, 0.45); }
+    th, td { padding: 11px 13px; text-align: left; vertical-align: top; border-bottom: 1px solid rgba(124, 104, 222, 0.22); }
+    th { background: rgba(75, 231, 255, 0.075); color: #dffaff; font-size: 0.8rem; letter-spacing: 0.02em; text-transform: uppercase; }
+    tr:last-child td { border-bottom: 0; }
+    tbody tr:nth-child(even) td { background: rgba(255, 255, 255, 0.018); }
+    .pill { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.74rem; font-weight: 700; white-space: nowrap; }
+    .pill.yes { background: rgba(255, 114, 189, 0.14); color: #ffc3e2; border: 1px solid rgba(255, 114, 189, 0.35); }
+    .pill.no { background: rgba(117, 240, 170, 0.12); color: #aaf5c9; border: 1px solid rgba(117, 240, 170, 0.32); }
+    .pill.later { background: rgba(255, 212, 92, 0.12); color: #ffe39b; border: 1px solid rgba(255, 212, 92, 0.38); }
+    .contact-box {
+      margin-top: 14px; padding: 16px 18px; border-radius: 14px;
+      background: linear-gradient(135deg, rgba(255, 114, 189, 0.13), rgba(75, 231, 255, 0.1));
+      border: 1px solid rgba(255, 114, 189, 0.35);
+    }
+    .contact-box .label { display: block; margin-bottom: 3px; color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700; }
+    .contact-box a { font-size: 1.12rem; font-weight: 750; color: #ffffff; overflow-wrap: anywhere; }
+    .placeholder { padding: 1px 6px; border-radius: 6px; background: rgba(255, 212, 92, 0.2); color: var(--gold); font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 0.9em; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 10px;
+      border: 1px solid rgba(75, 231, 255, 0.4); background: rgba(75, 231, 255, 0.09);
+      color: #e9fcff; text-decoration: none; font-weight: 650; font-size: 0.88rem;
+    }
+    .btn:hover { border-color: var(--cyan); color: #ffffff; background: rgba(75, 231, 255, 0.16); }
+    footer.site { padding: 0 0 42px; color: var(--muted); font-size: 0.82rem; }
+    footer.site .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding-top: 18px; border-top: 1px solid var(--line); }
+    @media (max-width: 920px) {
+      .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .layout { grid-template-columns: 1fr; }
+      .toc { position: static; }
+      .toc ol { columns: 2; column-gap: 24px; }
+    }
+    @media (max-width: 560px) {
+      body { font-size: 16px; }
+      .hero { padding-top: 26px; }
+      .summary { padding: 17px; }
+      .cards { grid-template-columns: 1fr; }
+      .toc ol { columns: 1; }
+      section.doc { padding: 19px 17px; }
+      section.doc h2 { font-size: 1.17rem; }
+    }
+    @media print {
+      :root { color-scheme: light; }
+      body { background: #ffffff; color: #111111; font-size: 11pt; }
+      .wrap { width: 100%; }
+      .hero { padding-top: 0; }
+      .lang, .toc, .skip, .actions { display: none !important; }
+      h1 { color: #111111; background: none; -webkit-text-fill-color: #111111; }
+      .game-name, a, .eyebrow { color: #111111; }
+      .summary, section.doc, .contact-box, .card { background: #ffffff !important; border-color: #bbbbbb !important; box-shadow: none !important; color: #111111; }
+      .summary h2, .card strong, .card span, .muted, th, td, .num { color: #111111; }
+      .layout { display: block; }
+      section.doc { break-inside: avoid; }
+      .table-wrap { overflow: visible; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+
+  <header class="hero">
+    <div class="wrap">
+      <div class="topline">
+        <div class="brand">
+          <svg class="diamond" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 5 56 24 32 59 8 24Z" fill="#4be7ff"/><path d="M32 5 42 24 32 59 22 24Z" fill="#ffffff" opacity=".88"/><path d="M8 24h48" stroke="#0b0820" stroke-width="2" opacity=".35"/></svg>
+          <span>Legacy Worlds · Legal documents</span>
+        </div>
+        <a class="lang" href="index.html" lang="fr" hreflang="fr">Version française</a>
+      </div>
+
+      <span class="eyebrow">Privacy · Personal data</span>
+      <h1>Privacy Policy</h1>
+      <p class="game-name">Super Diamond Rush</p>
+
+      <ul class="meta" aria-label="Document information">
+        <li>Version 1.0</li>
+        <li>Effective December 30, 2026</li>
+        <li>App covered: 1.8.0 (versionCode 4)</li>
+        <li>Publisher: Legacy Worlds</li>
+        <li>Android · <code>com.legacyworlds.superdiamondrush</code></li>
+      </ul>
+
+      <div class="summary" aria-labelledby="key-points">
+        <h2 id="key-points">The essentials in 30 seconds</h2>
+        <div class="cards">
+          <div class="card"><strong>Your game data stays on your device</strong><span>Diamonds, boosters, scores, statistics and settings are stored locally, with no account and no publisher server.</span></div>
+          <div class="card"><strong>No Google Account sign-in required</strong><span>The game launches and plays without an account. No Google Play Games profile is used in version 1.8.0.</span></div>
+          <div class="card"><strong>Rewarded ads are voluntary</strong><span>Only the optional rewarded ad uses Google AdMob. It is shown only when you tap the dedicated button.</span></div>
+          <div class="card"><strong>Online leaderboard is not active</strong><span>Version 1.8.0 displays “Coming soon”: no score is sent online. See § 4 for details.</span></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap layout">
+    <nav class="toc" aria-label="Table of contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#controller">Data controller</a></li>
+        <li><a href="#local-data">Data stored on your device</a></li>
+        <li><a href="#ads">Rewarded ads and Google AdMob</a></li>
+        <li><a href="#leaderboard">Online leaderboard</a></li>
+        <li><a href="#no-collection">What we do not do</a></li>
+        <li><a href="#security">Data security</a></li>
+        <li><a href="#retention">Retention periods</a></li>
+        <li><a href="#recipients">Recipients and transfers outside the EU</a></li>
+        <li><a href="#rights">Your rights</a></li>
+        <li><a href="#children">Children</a></li>
+        <li><a href="#cookies">Cookies and trackers</a></li>
+        <li><a href="#changes">Changes to this Policy</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ol>
+    </nav>
+
+    <main id="content">
+      <section class="doc" id="controller">
+        <h2><span class="num">01</span>Data controller</h2>
+        <p>This Privacy Policy (the “<strong>Policy</strong>”) describes how <strong>Legacy Worlds</strong> (the “<strong>Publisher</strong>”, “<strong>we</strong>”, “<strong>us</strong>”), publisher of the mobile game <strong>Super Diamond Rush</strong> (the “<strong>Game</strong>”), processes personal data in connection with your use of the Game on Android.</p>
+        <p>It applies to version <strong>1.8.0</strong> published under the identifier <code>com.legacyworlds.superdiamondrush</code>, as well as to the web page hosting it. For any privacy question or to exercise your rights, please use the address in <a href="#contact">§ 13</a>.</p>
+        <div class="callout"><strong>Languages.</strong> This Policy is originally drafted in French. This English version is provided for international users. In the event of a conflict, the <a href="index.html" hreflang="fr" lang="fr">French version</a> shall prevail to the extent permitted by applicable law.</div>
+      </section>
+
+      <section class="doc" id="local-data">
+        <h2><span class="num">02</span>Data stored on your device</h2>
+        <p>The Game saves your progress in a local file (<code>save.json</code>) inside the application’s private storage. This information is used only to operate the Game and is <strong>not transmitted to the Publisher</strong> in version 1.8.0.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>Game data processed locally on your device</caption>
+            <thead><tr><th scope="col">Data</th><th scope="col">Purpose</th><th scope="col">Storage</th></tr></thead>
+            <tbody>
+              <tr><td>Diamond balance, purchased boosters and quantities</td><td>Progress, shop purchases and booster use</td><td>Device only</td></tr>
+              <tr><td>Top 10 scores (score, cascade, boosters used, date), statistics (games played, best score, best cascade)</td><td>Local leaderboard and progress tracking</td><td>Device only</td></tr>
+              <tr><td>Unlocked music tracks and selected game music</td><td>In-game music customisation</td><td>Device only</td></tr>
+              <tr><td>Settings: volumes, haptics, game music</td><td>Remembering your preferences</td><td>Device only</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The save file is written atomically and remains within the Android application sandbox. Android cloud backup is disabled (<code>android:allowBackup="false"</code>). You can erase your progress at any time via <strong>Settings → Erase progress</strong> (volume and haptics settings are kept), or delete all local data by uninstalling the Game. Detailed steps are gathered on the <a href="data-deletion.html">Delete your data</a> page.</p>
+      </section>
+
+      <section class="doc" id="ads">
+        <h2><span class="num">03</span>Rewarded ads and Google AdMob</h2>
+        <p>The Game offers an <strong>optional rewarded ad</strong>: if you voluntarily tap the dedicated button in the shop, a video ad may be displayed and you receive <strong>3 diamonds</strong> once the ad has been watched in full. No ad is forced in order to play, and the Game remains usable without ever opening an ad.</p>
+        <p>To prepare and serve this ad, the application includes the <strong>Google Mobile Ads SDK</strong> (Google AdMob) and the <strong>Google User Messaging Platform</strong> (UMP) consent module. On Android, the advertising SDK is initialised at app launch to manage consent and preload an ad; the ad itself is only displayed when you take that action.</p>
+
+        <h3>Data processed by Google’s advertising SDK</h3>
+        <p>According to Google’s documentation for the Google Mobile Ads SDK, the following data is automatically collected and shared by the SDK for advertising, analytics and fraud prevention purposes:</p>
+        <div class="table-wrap">
+          <table>
+            <caption>Data processed by the Google Mobile Ads SDK — recipient: Google</caption>
+            <thead><tr><th scope="col">Category</th><th scope="col">Examples</th><th scope="col">Purposes</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Approximate location</strong></td><td>IP address, which may be used to estimate the general region of the device. The Game does not request any precise location permission.</td><td>Advertising, analytics, fraud prevention</td></tr>
+              <tr><td><strong>User product interactions</strong></td><td>App launches, taps, ad video views and interactions with advertising</td><td>Advertising, analytics, fraud prevention</td></tr>
+              <tr><td><strong>Diagnostic information</strong></td><td>App and SDK performance data: crash logs, launch time, hang rate, energy usage</td><td>Advertising, analytics, fraud prevention</td></tr>
+              <tr><td><strong>Device and account identifiers</strong></td><td>Android advertising ID, App Set ID and, where applicable, other identifiers related to accounts signed in on the device</td><td>Advertising, analytics, fraud prevention</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small muted">Source: Google documentation “Google Play data disclosure — GMA Next-Gen SDK”, consulted on December 30, 2026. Google may change the data processed by its SDKs; we update this Policy when necessary.</p>
+
+        <h3>Consent and legal basis</h3>
+        <ul>
+          <li>Where required by law (in particular in the European Economic Area, the United Kingdom and Switzerland), a UMP consent form is presented at app launch, before the advertising SDK is initialised and before personalised ads are served. You may refuse personalised ads; the Game remains playable and the rewarded ad may be offered in a non-personalised or limited form.</li>
+          <li>Depending on the case, the legal bases are your <strong>consent</strong>, the performance of the service you request by choosing to watch an ad, or the <strong>legitimate interest</strong> of the Publisher and Google in ensuring security, fraud prevention and the proper functioning of the advertising service.</li>
+          <li>Google processes this data in accordance with its own privacy policy at <a href="https://policies.google.com/privacy" rel="noopener noreferrer">policies.google.com/privacy</a>. You can manage your Google ad preferences at <a href="https://myadcenter.google.com/" rel="noopener noreferrer">myadcenter.google.com</a>.</li>
+        </ul>
+
+        <h3>Managing or withdrawing consent</h3>
+        <p>You may at any time reset or delete your advertising ID and turn off ad personalisation in Android settings (under <em>Privacy</em> / <em>Ads</em>, the exact wording varies by version and manufacturer). You may also contact us at the address in <a href="#contact">§ 13</a> with any question about your advertising choices.</p>
+        <div class="callout warn"><strong>Important information about version 1.8.0.</strong> The Game does not yet include an in-app “Privacy options” button to reopen the UMP consent form. For affected users, advertising choices are therefore currently managed through Android settings and through the UMP form when it is presented. An update will need to add direct access to these choices before production release (see the launch note accompanying this Policy).</div>
+      </section>
+
+      <section class="doc" id="leaderboard">
+        <h2><span class="num">04</span>Online leaderboard</h2>
+        <p><span class="pill later">Not active in version 1.8.0</span></p>
+        <p>In version 1.8.0, the <strong>ONLINE</strong> leaderboard tab only displays “Coming soon”. <strong>No score is sent to any server, no Google Account is used and no player identifier is collected</strong> for the leaderboard. Only the local leaderboard described in <a href="#local-data">§ 2</a> is operational.</p>
+
+        <h3>Planned development: Google Play Games Services</h3>
+        <p>If a later version enables an online leaderboard through <strong>Google Play Games Services</strong>, the following data may be processed to display and secure the leaderboard: Play Games player ID, gamertag and, where applicable, public avatar, score and date the score was achieved. Such processing would be based on the performance of the requested leaderboard service and/or your consent, with Google acting as the gaming platform. Signing in to a Play Games profile would then be required to view and join the online leaderboard, while the core Game, local save and local leaderboard would remain accessible without signing in.</p>
+        <p>This Policy and Google Play’s Data safety section will be updated <strong>before</strong> any such leaderboard is enabled. Version 1.8.0 described here does not collect any of this Play Games data.</p>
+      </section>
+
+      <section class="doc" id="no-collection">
+        <h2><span class="num">05</span>What we do not do</h2>
+        <p>In version 1.8.0, the Publisher:</p>
+        <ul>
+          <li>does not create or manage player accounts and does not ask for your name, email address or phone number;</li>
+          <li>does not operate any server receiving your game data and does not offer cloud save or cross-device restore;</li>
+          <li>does not use any analytics, crash-reporting, ad-tracking or social-network SDK other than the Google Mobile Ads / UMP SDK described above;</li>
+          <li>does not request access to your precise location, contacts, photos, camera, microphone, files or SMS messages;</li>
+          <li>does not offer any real-money in-app purchase and does not process any banking data. Diamonds are earned only by playing or, voluntarily, by watching a rewarded ad;</li>
+          <li>does not sell or rent your personal data.</li>
+        </ul>
+      </section>
+
+      <section class="doc" id="security">
+        <h2><span class="num">06</span>Data security</h2>
+        <ul>
+          <li><strong>Local data:</strong> stored in the application’s private directory, protected by the Android sandbox, and containing no sensitive data. It is not encrypted at rest by us; we therefore recommend not storing confidential information there, which the Game does not offer anyway.</li>
+          <li><strong>Backup:</strong> Android cloud backup is disabled and the save file is written atomically to reduce the risk of corruption.</li>
+          <li><strong>Advertising:</strong> Google states that data collected by the Google Mobile Ads SDK is encrypted in transit using TLS. The Game includes no other network communication module.</li>
+          <li><strong>Access:</strong> the Publisher does not access your local game data and has no server containing your personal data in version 1.8.0. Advertising data is accessible to Google as the SDK provider.</li>
+        </ul>
+        <p>No system is infallible. If you believe a security vulnerability affects the Game, please report it to the address in <a href="#contact">§ 13</a> so that we can address it.</p>
+      </section>
+
+      <section class="doc" id="retention">
+        <h2><span class="num">07</span>Retention periods</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">Data</th><th scope="col">Retention period</th></tr></thead>
+            <tbody>
+              <tr><td>Local progress and save data (diamonds, boosters, scores, statistics, music, settings)</td><td>Until you erase your progress, clear the app’s data or uninstall the Game.</td></tr>
+              <tr><td>Data collected by the Google Mobile Ads SDK (approximate location, interactions, diagnostics, identifiers)</td><td>As determined by Google in its privacy policy and applicable settings.</td></tr>
+              <tr><td>Emails you send us (sender address and message content)</td><td>As long as necessary to handle your request, then deleted, unless a longer retention period is required by law.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc" id="recipients">
+        <h2><span class="num">08</span>Recipients and transfers outside the European Union</h2>
+        <p>In version 1.8.0, the only data leaving your device is the data processed by the Google Mobile Ads / UMP SDK. It is intended for <strong>Google LLC</strong> and its affiliates, as well as the advertising partners integrated into the Google AdMob ecosystem, for the purposes described in <a href="#ads">§ 3</a>. The Publisher does not receive this data in a form that directly identifies the user.</p>
+        <p>As Google is an international company, this data may be processed in countries outside the European Economic Area, including the United States. Google states that it implements appropriate safeguards for such transfers (such as the European Commission’s standard contractual clauses or the EU–US Data Privacy Framework where applicable). See <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google’s privacy policy</a> for more details.</p>
+        <p>The Publisher does not sell, rent or transfer any data to any other third party. The sharing with Google and its advertising partners described in <a href="#ads">§ 3</a> is the only data sharing related to advertising.</p>
+      </section>
+
+      <section class="doc" id="rights">
+        <h2><span class="num">09</span>Your rights</h2>
+        <p>If you reside in the European Economic Area, the United Kingdom, Switzerland or another jurisdiction granting equivalent rights, you have in particular the following rights:</p>
+        <ul>
+          <li><strong>Access</strong> to your personal data and information about its processing;</li>
+          <li><strong>Rectification</strong> of inaccurate data;</li>
+          <li><strong>Erasure</strong> of your data;</li>
+          <li><strong>Restriction</strong> of and <strong>objection</strong> to processing, including direct marketing;</li>
+          <li><strong>Portability</strong> of data you provided;</li>
+          <li><strong>Withdrawal of consent</strong> at any time, without affecting the lawfulness of processing carried out before withdrawal;</li>
+          <li><strong>Complaint</strong> to your supervisory authority (in France, the CNIL: <a href="https://www.cnil.fr/fr/plaintes" rel="noopener noreferrer">cnil.fr</a>).</li>
+        </ul>
+        <p>If you reside in another region (for example the United States, Canada, Brazil or the United Kingdom), you may also contact us at the address in <a href="#contact">§ 13</a> to learn about and exercise the rights granted by applicable local law, including, where applicable, your choices regarding targeted advertising.</p>
+        <p>To exercise these rights, contact us at the address in <a href="#contact">§ 13</a>. We will reply within one month, which may be extended by two months for complex requests. Proof of identity may be requested where there are reasonable doubts about your identity.</p>
+        <p>For local game data, you can erase it yourself from the Game’s settings or by uninstalling the application. For advertising data managed by Google, you can use your Android advertising ID controls and the settings in <a href="https://myadcenter.google.com/" rel="noopener noreferrer">My Ad Center</a>; we can also guide you on request. Step-by-step instructions, including for advertising data, are available on the <a href="data-deletion.html">Delete your data</a> page.</p>
+      </section>
+
+      <section class="doc" id="children">
+        <h2><span class="num">10</span>Children</h2>
+        <p>The Game is intended for audiences aged <strong>13 and over</strong> and is not directed to children under 13. We do not knowingly collect personal data from children under 13. Local game data cannot identify you and the Game does not ask for any personal information.</p>
+        <p>If you believe a child has provided us with personal data, please contact us at the address in <a href="#contact">§ 13</a> so that we can take appropriate action.</p>
+      </section>
+
+      <section class="doc" id="cookies">
+        <h2><span class="num">11</span>Cookies and trackers</h2>
+        <p>The web page hosting this Policy is a static page: it uses <strong>no cookies</strong>, no audience-measurement tool and no external resource (font, script or remote image). In the Game, the advertising SDK uses the technical identifiers described in <a href="#ads">§ 3</a>, not browser cookies.</p>
+      </section>
+
+      <section class="doc" id="changes">
+        <h2><span class="num">12</span>Changes to this Policy</h2>
+        <p>We may update this Policy to reflect changes to the Game, the services used or applicable law. The effective date and version number appear at the top of the page. In the event of a material change (for example enabling the online leaderboard or adding a new data service), we will inform users by appropriate means, in particular through a Game update, and will update the Google Play listing before the change takes effect.</p>
+        <p>Previous versions are available from the Publisher on request.</p>
+      </section>
+
+      <section class="doc" id="contact">
+        <h2><span class="num">13</span>Contact</h2>
+        <p>For any question, rights request or security report concerning <strong>Super Diamond Rush</strong> and this Policy:</p>
+        <div class="contact-box">
+          <span class="label">Publisher — Legacy Worlds</span>
+          <a href="mailto:__CONTACT_EMAIL__">__CONTACT_EMAIL__</a>
+        </div>
+        <div class="actions">
+          <a class="btn" href="mailto:__CONTACT_EMAIL__">Email the publisher</a>
+          <a class="btn" href="data-deletion.html">Delete your data</a>
+          <a class="btn" href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a>
+          <a class="btn" href="index.html" hreflang="fr" lang="fr">Lire en français</a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site">
+    <div class="wrap">
+      <div class="foot">
+        <span>Super Diamond Rush v1.8.0 — Privacy Policy — Version 1.0, December 30, 2026</span>
+        <span>© 2026 Legacy Worlds · <a href="data-deletion.html">Delete your data</a> · <a href="index.html" hreflang="fr" lang="fr">Français</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

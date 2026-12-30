@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delete your data — Super Diamond Rush</title>
+  <meta name="description" content="How to delete your local game data and manage your advertising data for Super Diamond Rush (Legacy Worlds).">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0b0820">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+  <link rel="canonical" href="__DELETION_URL_EN__">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Delete your data — Super Diamond Rush">
+  <meta property="og:description" content="How to delete your local game data and manage your advertising data for Super Diamond Rush.">
+  <meta property="og:url" content="__DELETION_URL_EN__">
+  <link rel="alternate" hreflang="fr" href="__DELETION_URL_FR__">
+  <link rel="alternate" hreflang="en" href="__DELETION_URL_EN__">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0820'/%3E%3Cpath d='M32 9 52 25 32 55 12 25Z' fill='%2335e6ff'/%3E%3Cpath d='M32 9 41 25 32 55 23 25Z' fill='%23ffffff' opacity='.85'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080617;
+      --panel: rgba(20, 13, 52, 0.86);
+      --panel-2: rgba(29, 19, 72, 0.72);
+      --ink: #f4f1ff;
+      --muted: #bbb4dd;
+      --line: rgba(124, 104, 222, 0.35);
+      --cyan: #4be7ff;
+      --pink: #ff72bd;
+      --gold: #ffd45c;
+      --radius: 18px;
+      --max: 1040px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      background:
+        radial-gradient(1100px 620px at 85% -10%, rgba(255, 114, 189, 0.22), transparent 62%),
+        radial-gradient(900px 620px at 0% 8%, rgba(75, 231, 255, 0.16), transparent 58%),
+        radial-gradient(900px 700px at 50% 110%, rgba(124, 78, 255, 0.2), transparent 62%),
+        var(--bg);
+      font-family: "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--cyan); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: #ffffff; }
+    a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
+    .skip { position: absolute; left: -9999px; top: 0; z-index: 10; background: var(--gold); color: #17102e; padding: 10px 16px; font-weight: 700; }
+    .skip:focus { left: 16px; top: 16px; }
+    .wrap { width: min(var(--max), calc(100% - 36px)); margin: 0 auto; }
+    .hero { padding: 44px 0 22px; }
+    .topline { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; font-size: 0.8rem; color: var(--muted); }
+    .diamond { width: 26px; height: 26px; flex: 0 0 26px; filter: drop-shadow(0 0 10px rgba(75, 231, 255, 0.55)); }
+    .lang { display: inline-flex; align-items: center; gap: 6px; padding: 6px 13px; border-radius: 999px; border: 1px solid var(--line); background: rgba(13, 9, 38, 0.7); color: var(--ink); font-size: 0.83rem; font-weight: 600; text-decoration: none; }
+    .lang:hover { border-color: var(--cyan); color: var(--cyan); }
+    .eyebrow { display: inline-block; margin: 30px 0 10px; padding: 5px 12px; border-radius: 999px; border: 1px solid rgba(255, 114, 189, 0.45); background: rgba(255, 114, 189, 0.1); color: #ffc3e2; font-size: 0.76rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+    h1 { margin: 0 0 10px; font-size: clamp(2.05rem, 5.4vw, 3.3rem); line-height: 1.06; letter-spacing: -0.025em; font-weight: 850; background: linear-gradient(95deg, #ffffff 8%, #ffd2e9 46%, #8ff2ff 96%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .game-name { margin: 0; font-size: clamp(1.05rem, 2.3vw, 1.28rem); font-weight: 700; color: var(--gold); letter-spacing: 0.01em; }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; padding: 0; list-style: none; }
+    .meta li { padding: 5px 11px; border-radius: 999px; background: rgba(255, 255, 255, 0.055); border: 1px solid rgba(255, 255, 255, 0.1); color: var(--muted); font-size: 0.8rem; }
+    .summary { margin: 24px 0 0; padding: 22px; border-radius: var(--radius); background: linear-gradient(145deg, rgba(31, 20, 82, 0.92), rgba(13, 10, 41, 0.92)); border: 1px solid rgba(75, 231, 255, 0.28); box-shadow: 0 22px 70px rgba(0, 0, 0, 0.32); }
+    .summary h2 { margin: 0 0 14px; font-size: 1.05rem; letter-spacing: 0.01em; color: var(--cyan); }
+    .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .card { padding: 14px; border-radius: 13px; background: var(--panel-2); border: 1px solid var(--line); }
+    .card strong { display: block; margin-bottom: 4px; font-size: 0.93rem; color: #ffffff; }
+    .card span { display: block; font-size: 0.82rem; line-height: 1.48; color: var(--muted); }
+    .content { padding: 26px 0 56px; display: grid; gap: 16px; }
+    section.doc { padding: 24px 26px; border-radius: var(--radius); background: var(--panel); border: 1px solid var(--line); box-shadow: 0 14px 40px rgba(0, 0, 0, 0.18); }
+    section.doc h2 { display: flex; align-items: baseline; gap: 10px; margin: 0 0 12px; font-size: 1.3rem; line-height: 1.28; letter-spacing: -0.01em; color: #ffffff; }
+    .num { flex: 0 0 auto; min-width: 1.9em; padding: 2px 8px 3px; border-radius: 8px; background: rgba(75, 231, 255, 0.12); border: 1px solid rgba(75, 231, 255, 0.3); color: var(--cyan); font-size: 0.78em; font-weight: 800; text-align: center; letter-spacing: 0.03em; }
+    section.doc h3 { margin: 20px 0 8px; font-size: 1.02rem; color: var(--gold); }
+    section.doc p { margin: 0 0 12px; }
+    section.doc p:last-child, section.doc ul:last-child, section.doc ol:last-child { margin-bottom: 0; }
+    section.doc ul, section.doc ol { margin: 0 0 12px; padding-left: 22px; }
+    section.doc li { margin: 6px 0; }
+    .muted { color: var(--muted); }
+    .small { font-size: 0.86rem; line-height: 1.55; }
+    .steps { counter-reset: step; list-style: none; padding-left: 0 !important; }
+    .steps li { position: relative; margin: 0 0 12px; padding: 12px 14px 12px 50px; border-radius: 12px; background: rgba(13, 9, 38, 0.55); border: 1px solid var(--line); }
+    .steps li::before { counter-increment: step; content: counter(step); position: absolute; left: 13px; top: 12px; width: 25px; height: 25px; border-radius: 8px; background: rgba(75, 231, 255, 0.14); border: 1px solid rgba(75, 231, 255, 0.35); color: var(--cyan); font-weight: 800; font-size: 0.82rem; text-align: center; line-height: 24px; }
+    .callout { margin: 14px 0; padding: 13px 15px; border-radius: 12px; background: rgba(75, 231, 255, 0.075); border: 1px solid rgba(75, 231, 255, 0.25); font-size: 0.92rem; }
+    .callout.warn { background: rgba(255, 212, 92, 0.1); border-color: rgba(255, 212, 92, 0.45); }
+    .callout strong { color: #ffffff; }
+    .table-wrap { margin: 14px 0; overflow-x: auto; border: 1px solid var(--line); border-radius: 13px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; line-height: 1.5; }
+    th, td { padding: 11px 13px; text-align: left; vertical-align: top; border-bottom: 1px solid rgba(124, 104, 222, 0.22); }
+    th { background: rgba(75, 231, 255, 0.075); color: #dffaff; font-size: 0.8rem; letter-spacing: 0.02em; text-transform: uppercase; }
+    tr:last-child td { border-bottom: 0; }
+    .contact-box { margin-top: 14px; padding: 16px 18px; border-radius: 14px; background: linear-gradient(135deg, rgba(255, 114, 189, 0.13), rgba(75, 231, 255, 0.1)); border: 1px solid rgba(255, 114, 189, 0.35); }
+    .contact-box .label { display: block; margin-bottom: 3px; color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700; }
+    .contact-box a { font-size: 1.12rem; font-weight: 750; color: #ffffff; overflow-wrap: anywhere; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 10px; border: 1px solid rgba(75, 231, 255, 0.4); background: rgba(75, 231, 255, 0.09); color: #e9fcff; text-decoration: none; font-weight: 650; font-size: 0.88rem; }
+    .btn:hover { border-color: var(--cyan); color: #ffffff; background: rgba(75, 231, 255, 0.16); }
+    footer.site { padding: 0 0 42px; color: var(--muted); font-size: 0.82rem; }
+    footer.site .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding-top: 18px; border-top: 1px solid var(--line); }
+    @media (max-width: 820px) {
+      .cards { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 560px) {
+      body { font-size: 16px; }
+      .hero { padding-top: 26px; }
+      .summary { padding: 17px; }
+      section.doc { padding: 19px 17px; }
+      section.doc h2 { font-size: 1.17rem; }
+    }
+    @media print {
+      :root { color-scheme: light; }
+      body { background: #ffffff; color: #111111; font-size: 11pt; }
+      .wrap { width: 100%; }
+      .hero { padding-top: 0; }
+      .lang, .skip, .actions { display: none !important; }
+      h1 { color: #111111; background: none; -webkit-text-fill-color: #111111; }
+      .game-name, a, .eyebrow { color: #111111; }
+      .summary, section.doc, .contact-box, .card { background: #ffffff !important; border-color: #bbbbbb !important; box-shadow: none !important; color: #111111; }
+      .summary h2, .card strong, .card span, .muted, th, td, .num { color: #111111; }
+      section.doc { break-inside: avoid; }
+      .table-wrap { overflow: visible; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+
+  <header class="hero">
+    <div class="wrap">
+      <div class="topline">
+        <div class="brand">
+          <svg class="diamond" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 5 56 24 32 59 8 24Z" fill="#4be7ff"/><path d="M32 5 42 24 32 59 22 24Z" fill="#ffffff" opacity=".88"/><path d="M8 24h48" stroke="#0b0820" stroke-width="2" opacity=".35"/></svg>
+          <span>Legacy Worlds · Legal documents</span>
+        </div>
+        <a class="lang" href="suppression-donnees.html" lang="fr" hreflang="fr">Version française</a>
+      </div>
+
+      <span class="eyebrow">Privacy · Data deletion</span>
+      <h1>Delete your data</h1>
+      <p class="game-name">Super Diamond Rush</p>
+
+      <ul class="meta" aria-label="Document information">
+        <li>Version 1.0</li>
+        <li>Effective December 30, 2026</li>
+        <li>App covered: 1.8.0 (versionCode 4)</li>
+        <li>Publisher: Legacy Worlds</li>
+      </ul>
+
+      <div class="summary" aria-labelledby="key-points">
+        <h2 id="key-points">How to delete your data</h2>
+        <div class="cards">
+          <div class="card"><strong>Game data: on your device</strong><span>You can erase it yourself at any time in the Game or by uninstalling the app. The Publisher keeps no copy.</span></div>
+          <div class="card"><strong>Advertising data: managed by Google</strong><span>The Google AdMob SDK processes certain data for advertising. You can reset your advertising ID and use Google’s controls.</span></div>
+          <div class="card"><strong>No account to delete</strong><span>Version 1.8.0 creates no player account and sends no game data to the Publisher.</span></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="content" class="wrap content">
+    <section class="doc" id="covered-data">
+      <h2><span class="num">01</span>Which data is covered?</h2>
+      <p>This page explains how to delete data related to <strong>Super Diamond Rush</strong> (version 1.8.0, <code>com.legacyworlds.superdiamondrush</code>), published by <strong>Legacy Worlds</strong>, and how to manage data processed by the <strong>Google Mobile Ads</strong> SDK (Google AdMob). It supplements the <a href="en.html">Privacy Policy</a>, whose principles it reflects.</p>
+      <ul>
+        <li><strong>Local game data</strong>: diamonds, purchased boosters, top 10 scores, statistics, unlocked music, selected music and settings. It is stored only in the app’s private storage on your device.</li>
+        <li><strong>Advertising data</strong>: approximate location (IP address), user product interactions, diagnostic information, device and account identifiers (including the Android advertising ID). It is collected and shared by the Google Mobile Ads SDK for advertising, analytics and fraud prevention. The Publisher does not receive this data and has no server storing it.</li>
+      </ul>
+    </section>
+
+    <section class="doc" id="local-game-data">
+      <h2><span class="num">02</span>Delete your local game data</h2>
+      <h3>Option A — From the Game (no uninstall)</h3>
+      <ol class="steps">
+        <li>Open <strong>Super Diamond Rush</strong> and go to <strong>Settings</strong> (French UI: <em>Réglages</em>).</li>
+        <li>Tap <strong>EFFACER LA PROGRESSION</strong> (Erase progress).</li>
+        <li>Tap a second time within 3 seconds to confirm when the button reads « APPUIE ENCORE POUR CONFIRMER » (Tap again to confirm).</li>
+      </ol>
+      <p>Result: <strong>diamonds, boosters, scores, statistics and purchased music</strong> are erased immediately. Volume and haptics settings are kept, and the game music returns to the default track.</p>
+      <h3>Option B — Clear all app data</h3>
+      <ul>
+        <li><strong>Uninstall the Game</strong>: Android then removes all local data (progress and settings).</li>
+        <li><strong>Or</strong> in Android: <em>Settings → Apps → Super Diamond Rush → Storage → Clear data</em> (wording varies by manufacturer).</li>
+      </ul>
+      <div class="callout"><strong>Please note:</strong> these actions are immediate and irreversible. Since game data is sent neither to the Publisher nor to a cloud backup, it cannot be restored after deletion.</div>
+    </section>
+
+    <section class="doc" id="ads-data">
+      <h2><span class="num">03</span>Manage or delete your advertising data (Google AdMob)</h2>
+      <p>The advertising data described above is processed by Google. The Publisher cannot access or delete it directly, but you can act using Google’s tools and your device settings:</p>
+      <ol class="steps">
+        <li><strong>Reset or delete your advertising ID</strong> in Android: <em>Settings → Privacy → Ads</em> (or <em>Security &amp; privacy → More privacy settings → Ads</em>, depending on Android version and manufacturer), then choose “Reset advertising ID” or “Delete advertising ID”.</li>
+        <li><strong>Manage ad personalisation</strong> at <a href="https://myadcenter.google.com/" rel="noopener noreferrer">My Ad Center</a> (myadcenter.google.com).</li>
+        <li><strong>Read or exercise your rights with Google</strong> through Google’s <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Privacy Policy</a>.</li>
+      </ol>
+      <div class="callout warn"><strong>Version 1.8.0:</strong> the Game does not yet include an in-app button to reopen the advertising consent form (UMP). In Europe, this form is presented at launch when required. Until a future update, advertising choices are managed through the Android settings and My Ad Center above.</div>
+    </section>
+
+    <section class="doc" id="email-request">
+      <h2><span class="num">04</span>Request deletion by email</h2>
+      <p>You may also send us your request at the address below. We have no player account or player database: we therefore cannot remotely delete data we do not hold, but we will guide you step by step and reply to your request within the timeframes stated.</p>
+      <ol class="steps">
+        <li>Send an email to <strong>__CONTACT_EMAIL__</strong> with the subject “Data deletion — Super Diamond Rush”.</li>
+        <li>Tell us your device type (Android) and what you want to delete or manage: local game data, advertising ID, advertising consent, or a general question.</li>
+        <li>We reply within <strong>one month</strong> (extendable by two months for complex requests), with the steps suited to your situation.</li>
+      </ol>
+      <div class="contact-box">
+        <span class="label">Publisher — Legacy Worlds · Privacy contact</span>
+        <a href="mailto:__CONTACT_EMAIL__">__CONTACT_EMAIL__</a>
+      </div>
+    </section>
+
+    <section class="doc" id="retention">
+      <h2><span class="num">05</span>What is deleted, what is kept, and for how long</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Data</th><th scope="col">Deletion</th><th scope="col">Retention</th></tr></thead>
+          <tbody>
+            <tr><td>Local game data (diamonds, boosters, scores, statistics, music, settings)</td><td>Immediate, by yourself: <em>Settings → EFFACER LA PROGRESSION</em>, <em>Clear data</em> or uninstall.</td><td>Until you erase it or uninstall the Game. The Publisher keeps no copy.</td></tr>
+            <tr><td>Advertising data processed by Google Mobile Ads</td><td>Through Android ad ID controls and Google’s tools (My Ad Center, requests to Google); we can guide you on request.</td><td>As determined by Google’s privacy policy and settings.</td></tr>
+            <tr><td>Emails sent to the Publisher about a request</td><td>Deleted once the request has been handled.</td><td>As long as necessary to handle the request, then deleted, unless a longer retention period is required by law.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="doc" id="contact">
+      <h2><span class="num">06</span>Learn more</h2>
+      <p>Full details of the processing, purposes, recipients, transfers outside the European Union and your rights are set out in the Privacy Policy.</p>
+      <div class="actions">
+        <a class="btn" href="en.html">Privacy Policy</a>
+        <a class="btn" href="mailto:__CONTACT_EMAIL__">Email the publisher</a>
+        <a class="btn" href="suppression-donnees.html" lang="fr" hreflang="fr">Version française</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <div class="foot">
+        <span>Super Diamond Rush v1.8.0 — Data deletion — Version 1.0, December 30, 2026</span>
+        <span>© 2026 Legacy Worlds · <a href="en.html">Privacy</a> · <a href="suppression-donnees.html" lang="fr" hreflang="fr">Français</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
